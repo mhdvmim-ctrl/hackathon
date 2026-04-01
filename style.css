@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.asosiy_bolim {
+    display: flex;
+    width: 100%;
+    height: 800px;
+    background: #FFFFFF;
+
+    .chap_menu {
+        width: 15%;
+        height: 1200px;
+
+        header {
+            width: 100%;
+            height: 50px;
+            margin-top: 20px;
+
+            nav {
+                width: 100%;
+                height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: space-around;
+
+                ul {
+                    width: 70%;
+
+                    li {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-around;
+                        width: 100%;
+
+                        a {
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-around;
+                            width: 100%;
+                            color: black;
+                            text-decoration: none;
+
+                            font-family: sans-serif;
+                            font-weight: 600;
+                            font-style: SemiBold;
+                            font-size: 15px;
+                            line-height: 110.00000000000001%;
+                            letter-spacing: 0%;
+
+                        }
+                    }
+                }
+            }
+        }
+
+        .menu {
+            width: 70%;
+            margin-left: 15%;
+            height: 50px;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            border-radius: 20px;
+            transition: 1s;
+
+            h3 {
+                font-family: Poppins;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 14px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #8A8C90;
+            }
+
+        }
+
+
+        .menu:hover {
+            width: 73%;
+            margin-left: 15%;
+            height: 60px;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            transition: 1s;
+            border: 1px solid rgba(78, 78, 78, 0.542);
+            border-radius: 20px;
+            transition: 1s;
+
+            h3 {
+                font-family: Poppins;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 14px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #8A8C90;
+            }
+
+        }
+
+        .menu_active {
+            width: 70%;
+            margin-left: 15%;
+            height: 50px;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            background: #C2E66E;
+            border-radius: 8px;
+            transition: 1s;
+
+
+            h3 {
+                font-family: Poppins;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 14px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #000000;
+            }
+        }
+
+
+        .menu_active:hover {
+            width: 73%;
+            margin-left: 15%;
+            height: 60px;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            background: #C2E66E;
+            border-radius: 8px;
+            transition: 1s;
+
+            h3 {
+                font-family: Poppins;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 14px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #000000;
+            }
+        }
+
+        .bottom {
+            width: 80%;
+            height: 250px;
+            background: #FFCB65;
+            margin-left: 10%;
+            border-radius: 10px;
+            margin-top: 200px;
+
+            .sabzavod-img {
+                display: flex;
+                align-items: center;
+                justify-content: space-around;
+
+                .img1 {
+                    width: 40%;
+                }
+
+                .img2 {
+                    width: 60%;
+                    margin-top: -30px;
+                }
+            }
+
+            h2 {
+                font-family: Poppins;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 15px;
+                line-height: 150%;
+                letter-spacing: 0%;
+                margin-left: 10%;
+            }
+
+            button {
+                width: 50%;
+                height: 35px;
+                margin-left: 10%;
+                margin-top: 35px;
+                border-radius: 12px;
+                border: none;
+                background: #C2E66E;
+
+
+                font-family: Poppins;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 12px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+
+            }
+        }
+
+        footer {
+            width: 70%;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            background: #F9F4F2;
+            margin-left: 15%;
+            margin-top: 20px;
+            border-radius: 15px;
+            transition: 1s;
+
+            h3 {
+                font-family: Poppins;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 14px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #8A8C90;
+            }
+        }
+
+
+        footer:hover {
+            width: 73%;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            background: #F9F4F2;
+            margin-left: 15%;
+            margin-top: 20px;
+            border-radius: 15px;
+            transition: 1s;
+
+            h3 {
+                font-family: Poppins;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 14px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #8A8C90;
+            }
+        }
+    }
+
+
+    .orta_menu {
+        width: 65%;
+        height: 1200px;
+
+        header {
+            width: 100%;
+            height: 50px;
+            margin-top: 20px;
+
+            nav {
+                width: 100%;
+                height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                .orta_menu-ul1 {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    list-style: none;
+
+                    li:nth-child(1) {
+                        margin-left: 30px;
+
+                        a {
+                            font-family: sans-serif;
+                            font-weight: 600;
+                            font-style: SemiBold;
+                            font-size: 22px;
+                            line-height: 108%;
+                            letter-spacing: 0%;
+                            text-decoration: none;
+                            color: black;
+                            cursor: pointer;
+                        }
+                    }
+
+
+                }
+
+                .orta_menu-ul2 {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    list-style: none;
+                    gap: 20px;
+
+
+                    button {
+                        transition: 1s;
+                        cursor: pointer;
+                    }
+
+                    .orta_menu-ul2-bnt1:hover {
+                        height: 45px;
+                        width: 205px;
+                    }
+
+                    .orta_menu-ul2-bnt1 {
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+                        height: 40px;
+                        width: 200px;
+                        padding-left: 10px;
+                        border-radius: 10px;
+                        border: none;
+
+                        h3 {
+                            font-family: sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 14px;
+                            line-height: 125%;
+                            letter-spacing: 0%;
+                            color: #8C8D8C;
+                        }
+                    }
+
+
+                    .orta_menu-ul2-bnt2:hover {
+                        height: 45px;
+                        width: 45px;
+                    }
+
+                    .orta_menu-ul2-bnt2 {
+                        width: 40px;
+                        height: 40px;
+                        border-radius: 10px;
+                        align-items: center;
+                        justify-content: center;
+                        display: flex;
+                        border: none;
+                    }
+
+
+                    .orta_menu-ul2-bnt3:hover {
+                        width: 155px;
+                        height: 45px;
+                    }
+
+                    .orta_menu-ul2-bnt3 {
+                        width: 150px;
+                        height: 40px;
+                        border-radius: 10px;
+                        border: none;
+                        background: #C2E66E;
+
+
+                        a {
+                            text-decoration: none;
+                            color: black;
+                            font-family: Poppins;
+                            font-weight: 500;
+                            font-style: Medium;
+                            font-size: 14px;
+                            line-height: 100%;
+                            letter-spacing: 0%;
+                            text-align: center;
+
+                        }
+                    }
+                }
+            }
+        }
+
+        .Featured_Menu {
+            width: 80%;
+            height: 30px;
+            margin-left: 10%;
+            margin-top: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            h3 {
+                font-family: sans-serif;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 14px;
+                line-height: 125%;
+                letter-spacing: 0%;
+
+            }
+        }
+    }
+}
